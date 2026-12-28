@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="cs"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Vývoj softwaru · Maturita 2027</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="quiz.css">
+<header><nav><b><i data-icon="code"></i>Maturita <em>2027</em></b><button id="info"><i data-icon="info"></i> O zkoušce</button></nav></header>
+<main>
+<section class="hero">
+<small>ÚSTNÍ MATURITA</small>
+<h1>Vývoj softwaru</h1>
+<div class="date"><i data-icon="cal"></i>17.–21. května 2027<span>•</span>25 otázek</div>
+<button class="primary" id="draw"><i data-icon="dice"></i>Vylosovat otázku</button>
+</section>
+<section class="progress"><strong>Můj pokrok</strong><span id="score"></span><div><div id="bar"></div></div><em id="percent"></em></section>
+<div class="quizbar"><div><strong>Kvízy ABCD</strong><span id="quizSummary">25 témat · 250 otázek</span></div><button id="stats">Statistiky →</button></div>
+<div class="line"><h2>Otázky <sub id="count"></sub></h2><label><i data-icon="search"></i><input id="search" type="search" placeholder="Hledat otázku…" aria-label="Hledat otázku"></label><button id="saved"><i data-icon="save"></i>Uložené</button></div>
+<div id="filters"></div><div id="list"></div>
+<footer>Pokrok se ukládá v tomto prohlížeči. <a href="https://www.skolavdf.cz/file/2539ktuaur1twnnlx4dt8tecfvkh6cl2/4it-4ite-it-dev-temata.pdf">Témata školy ↗</a></footer>
+</main>
+<dialog><button id="close" aria-label="Zavřít">×</button><article></article></dialog>
+<script>window.notes={};window.depth={};window.quiz={}</script>
+<script src="zaklady.js"></script><script src="pokrocile.js"></script><script src="databaze.js"></script><script src="basics-depth.js"></script><script src="web-depth.js"></script><script src="advanced-depth.js"></script><script src="sql-depth.js"></script><script src="quiz-a.js"></script>
+<script src="quiz-b.js"></script>
+<script src="quiz-c.js"></script>
+<script src="quiz.js"></script>
+<script src="study.js"></script></html>
