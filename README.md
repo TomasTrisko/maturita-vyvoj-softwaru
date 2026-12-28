@@ -8,6 +8,10 @@ Ke každému z 25 témat najdeš osnovu pro patnáctiminutovou odpověď, výkla
 
 U tématu stiskni **Kvíz**. V každém pokusu dostaneš deset otázek v náhodném pořadí a čtyři promíchané možnosti. Vždy vyber jednu odpověď. Po výběru uvidíš vysvětlení a můžeš pokračovat. Zavřený kvíz znovu otevřeš u stejného tématu.
 
+**Náhodný kvíz** vybírá 1 až 250 různých otázek z celé databáze. Zadej vlastní počet nebo využij rychlou volbu. Kratší kvíz nemusí zahrnout každé téma.
+
+**Moje chyby** vychází z poslední odpovědi na každou otázku ve všech dokončených pokusech. Jakmile ji zodpovíš správně a dokončíš kvíz, ze seznamu zmizí. Při další chybě se znovu zařadí. Každý režim si pamatuje vlastní rozpracovaný pokus.
+
 Ve **Statistikách** najdeš celkovou úspěšnost, výsledky jednotlivých témat a historii s rozborem chyb. Procenta se počítají ze všech odpovědí v dokončených pokusech včetně opakování. Označení učiva jako zvládnutého je samostatné.
 
 ## Uložení a spuštění

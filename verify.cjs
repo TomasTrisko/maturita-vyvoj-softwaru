@@ -31,3 +31,20 @@ for(let n=1;n<=25;n++){
   }
 }
 console.log('OK · 25 témat · '+seen.size+' kvízových otázek')
+
+const context = {window}
+vm.runInNewContext(read('pool.js'),context)
+const pool = context.quizPool('mix')
+assert.equal(pool.length,250)
+for(const count of [1,9,25,100,250]){
+  const sample=context.samplePool(pool,count)
+  assert.equal(sample.length,count)
+  assert.equal(new Set(sample.map(String)).size,count)
+}
+const previous={1:[{when:1,order:[2,3],picks:[2,1]}]}
+const repair={when:2,order:[[1,2]],picks:[1]}
+const again={when:3,order:[[1,2]],picks:[4]}
+assert.equal(String(context.quizPool('errors',previous)),'1,2')
+assert.equal(context.quizPool('errors',previous,[repair]).length,0)
+assert.equal(String(context.quizPool('errors',previous,[again,repair])),'1,2')
+console.log('OK · Náhodný výběr a oprava chyb')

@@ -1,0 +1,89 @@
+.quizbar {
+  gap: 16px;
+  padding-block: 18px;
+  background: linear-gradient(110deg, #1a253c, #111923 70%);
+}
+.quizbar #quizSummary {
+  display: block;
+  margin: 4px 0 0;
+  font-variant-numeric: tabular-nums;
+}
+.modebuttons, .quizview .presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.modebuttons button, .quizview .presets button {
+  justify-content: center;
+  min-height: 42px;
+  font-variant-numeric: tabular-nums;
+  transition: background-color .15s, border-color .15s;
+}
+#mixQuiz {
+  background: #afd0ff;
+  border-color: #afd0ff;
+  color: #0c1931;
+  font-weight: 700;
+}
+#mixQuiz:hover { background: #d3e6ff }
+#errorQuiz { background: #24202b; border-color: #58404e; color: #ffbdbe }
+#errorQuiz:not(:disabled):hover { background: #392530; border-color: #b36a79 }
+#errorQuiz:disabled { background: #171d26; color: #a4adbf; border-color: #303848; cursor: default }
+.quizview .amount {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  padding: 14px 16px;
+  background: #0d131c;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+}
+.quizview .amount label {
+  order: 0;
+  width: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-weight: 600;
+  color: #e0e8f4;
+}
+.quizview .amount input[type=number] {
+  width: 5.5em;
+  font-size: 17px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+  color: var(--mint);
+  border: 1px solid #3c5264;
+  border-radius: 8px;
+  background: #151f2c;
+  padding: 8px;
+}
+.quizview .amount input:focus { outline: 2px solid var(--mint); outline-offset: 2px }
+.quizview .amount input:invalid { border-color: #ff8992; color: #ffadb4 }
+.quizview .amount span { color: #b4bed0; font-size: 14px }
+.quizview .presets { margin: 12px 0 22px }
+.quizview .presets button { flex: 1 1 auto; min-width: 48px; padding: 8px 12px }
+.quizview .sourceTopic {
+  color: #b7caff;
+  margin: 12px 0 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.quizview .segments:has(> :nth-child(40)) { gap: 1px }
+.quizview .segments:has(> :nth-child(100)) { gap: 0 }
+.quizview .segments:has(> :nth-child(100)) span { border-radius: 0 }
+@media (max-width: 820px) {
+  .quizbar { flex-direction: column; align-items: stretch; gap: 12px }
+  .modebuttons button { flex: 1 1 auto }
+}
+@media (max-width: 520px) {
+  .modebuttons { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .modebuttons #mixQuiz { grid-column: 1 / -1 }
+  .modebuttons button, .modebuttons #stats { padding: 10px 6px; font-size: 13px }
+  .quizview .amount { grid-template-columns: auto 1fr; gap: 8px 12px; padding: 12px }
+  .quizview .amount label { grid-column: 1 / -1 }
+  .quizview .amount span { text-align: right }
+}
